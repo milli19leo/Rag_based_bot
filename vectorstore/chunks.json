@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is railway?",
+    "answer": "Railways is a mode of transport in which trains run on tracks to carry passengers and goods from one place to another",
+    "category": null
+  },
+  {
+    "question": "how many Zone in Railway?",
+    "answer": "There are 19 zone in railways",
+    "category": null
+  },
+  {
+    "question": "How many division in railway?",
+    "answer": "70+ division",
+    "category": null
+  },
+  {
+    "question": "Who is the rail minister of india ?",
+    "answer": "Ashwini vaishnaw",
+    "category": null
+  },
+  {
+    "question": "How many PU in Railway?",
+    "answer": "There are 8 pu in railways",
+    "category": null
+  },
+  {
+    "question": "How many workshop in Railway?",
+    "answer": "Over 100 workshops.",
+    "category": null
+  },
+  {
+    "question": "who is Railminister of india?",
+    "answer": "Ashwini Vaishnaw (as of 2025)",
+    "category": null
+  },
+  {
+    "question": "who is priminister of india?",
+    "answer": "Narendra Modi (as of 2025).",
+    "category": null
+  },
+  {
+    "question": "who is CRB of railway?",
+    "answer": "Satish Kumar (as of 2025) \u2013 Chairperson & CEO",
+    "category": "Railway Board"
+  },
+  {
+    "question": "How many project in CRiS\tAround?",
+    "answer": "80+ projects.",
+    "category": null
+  },
+  {
+    "question": "What is the meaning of MU project in cris?",
+    "answer": "Manufacuring Unit",
+    "category": null
+  },
+  {
+    "question": "Who is MD of Cris?",
+    "answer": "G.V.L. Satya kumar",
+    "category": null
+  },
+  {
+    "question": "Who is GM of Mu project?",
+    "answer": "Romen Rawat",
+    "category": null
+  },
+  {
+    "question": "How many engineer in MU project?",
+    "answer": "More than 10",
+    "category": null
+  },
+  {
+    "question": "What is CRIS?",
+    "answer": "The Centre for Railway Information Systems (CRIS) is an autonomous organization under India's Ministry of Railways, established in 1986 to act as the IT arm for Indian Railways. It develops, implements, and maintains critical information systems, including passenger ticketing (PRS/UTS), freight operations (FOIS)",
+    "category": "and crew management."
+  },
+  {
+    "question": "When was CRIS established?",
+    "answer": "1986",
+    "category": null
+  },
+  {
+    "question": "Where is CRIS headquartered?",
+    "answer": "Chanakyapuri",
+    "category": "New Delhi."
+  },
+  {
+    "question": "What is the main role of CRIS?",
+    "answer": "Developing, implementing",
+    "category": "and maintaining railway IT systems."
+  },
+  {
+    "question": "Who staffs CRIS?",
+    "answer": "A mix of IT professionals and railway domain experts.",
+    "category": null
+  },
+  {
+    "question": "Does CRIS support mobile ticketing?",
+    "answer": "Yes",
+    "category": "via apps for UTS and IRCT"
+  },
+  {
+    "question": "Is Aadhaar linked to ticketing?",
+    "answer": "Optional",
+    "category": "used for identity verification"
+  },
+  {
+    "question": "Does CRIS have a GIS system?",
+    "answer": "Yes",
+    "category": "for tracking assets using maps."
+  },
+  {
+    "question": "Is CRIS connected with ISRO?",
+    "answer": "Yes",
+    "category": "for GPS-based train tracking (RTIS project)."
+  },
+  {
+    "question": "Has CRIS won any awards?",
+    "answer": "Yes",
+    "category": "including the PM\u2019s Excellence Award."
+  },
+  {
+    "question": "Does CRIS collaborate internationally?",
+    "answer": "Primarily works with national bodies like ISRO.",
+    "category": null
+  },
+  {
+    "question": "What is \u201cOne India \u2013 One Ticket\u201d?",
+    "answer": "Unified ticketing for train and metro travel.",
+    "category": null
+  },
+  {
+    "question": "Where does CRIS operate?",
+    "answer": "All over India",
+    "category": "including remote regions like the Andamans."
+  },
+  {
+    "question": "What was the first project of CRIS?",
+    "answer": "COFOIS (Computerization of Freight Operations Information System).",
+    "category": null
+  },
+  {
+    "question": "Which organization handles online ticket bookings?",
+    "answer": "IRCTC (Frontend)",
+    "category": "CRIS (Backend - PRS/NGeT)."
+  },
+  {
+    "question": "Which system is used for freight train tracking?",
+    "answer": "FOIS (Freight Operations Information System).",
+    "category": null
+  },
+  {
+    "question": "What is the full form of WISE?",
+    "answer": "Workshop Information System.",
+    "category": null
+  },
+  {
+    "question": "What does the CMS system manage?",
+    "answer": "Train crew duty, rest",
+    "category": "and attendance."
+  },
+  {
+    "question": "Is there any CRIS app for unreserved ticketing?",
+    "answer": "Yes",
+    "category": "UTS on Mobile app."
+  },
+  {
+    "question": "How does CRIS support procurement?",
+    "answer": "Through e-Procurement and MMIS systems.",
+    "category": null
+  },
+  {
+    "question": "What does COA stand for?",
+    "answer": "Control Office Application.",
+    "category": null
+  },
+  {
+    "question": "Does CRIS support real-time parcel tracking?",
+    "answer": "Yes",
+    "category": "via SMS and the Parcel Management System."
+  },
+  {
+    "question": "Is CRIS working on AI or multilingual technology?",
+    "answer": "Yes",
+    "category": "recently partnered with BHASHINI for AI-based language support."
+  },
+  {
+    "question": "How improve passenger convenience?",
+    "answer": "Online booking & real-time info.",
+    "category": null
+  },
+  {
+    "question": "Is CRIS connected to Aadhaar?",
+    "answer": "Yes",
+    "category": "for verification."
+  },
+  {
+    "question": "What kind of data does CRIS manage?",
+    "answer": "Ticketing, freight",
+    "category": "schedules."
+  },
+  {
+    "question": "What is RTIS?",
+    "answer": "Real-Time Train Info System.",
+    "category": null
+  },
+  {
+    "question": "Does CRIS develop mobile apps?",
+    "answer": "Yes.",
+    "category": null
+  },
+  {
+    "question": "Is CRIS software used nationwide?",
+    "answer": "Yes",
+    "category": null
+  },
+  {
+    "question": "Does CRIS develop apps for Android and iOS?",
+    "answer": "Yes",
+    "category": null
+  },
+  {
+    "question": "What is RTIS collaboration?",
+    "answer": "CRIS and ISRO.",
+    "category": null
+  },
+  {
+    "question": "Does CRIS handle freight billing?",
+    "answer": "Yes.",
+    "category": null
+  },
+  {
+    "question": "How does CRIS help in disaster response?",
+    "answer": "Real-time info sharing.",
+    "category": null
+  },
+  {
+    "question": "Does CRIS provide customer support?",
+    "answer": "Yes",
+    "category": "via helpdesks and apps."
+  },
+  {
+    "question": "Is CRIS involved in train ticket cancellations?",
+    "answer": "Yes",
+    "category": null
+  },
+  {
+    "question": "Is CRIS linked with IRCTC?",
+    "answer": "Yes",
+    "category": "for ticket booking backend."
+  },
+  {
+    "question": "What technology does CRIS mainly use?",
+    "answer": "Java and Oracle.",
+    "category": null
+  },
+  {
+    "question": "Does CRIS offer mobile applications for passengers?",
+    "answer": "Yes",
+    "category": "including apps for ticket booking and enquiry."
+  },
+  {
+    "question": "How does CRIS contribute to Digital India?",
+    "answer": "By digitizing railway services and enabling online access.",
+    "category": null
+  },
+  {
+    "question": "What security measures does CRIS implement?",
+    "answer": "Data encryption and secure access protocols.",
+    "category": null
+  },
+  {
+    "question": "How does CRIS help like train accidents?",
+    "answer": "By providing timely data and coordination tools.",
+    "category": null
+  },
+  {
+    "question": "What is the role of CRIS in railway freight billing?",
+    "answer": "It automates freight billing and accounting.",
+    "category": null
+  },
+  {
+    "question": "Is CRIS part of the Digital India initiative?",
+    "answer": "Yes.",
+    "category": null
+  },
+  {
+    "question": "How does CRIS modernize Indian Railways?",
+    "answer": "IT automation and digital systems.",
+    "category": null
+  },
+  {
+    "question": "What is PRS?",
+    "answer": "Online reserved ticket booking system.",
+    "category": null
+  },
+  {
+    "question": "How does CRIS use Aadhaar?",
+    "answer": "Passenger ID verification.",
+    "category": null
+  },
+  {
+    "question": "How does CRIS secure data?",
+    "answer": "Encryption and access control.",
+    "category": null
+  },
+  {
+    "question": "How many employees work in CRIS?",
+    "answer": "Around 700+ employees including engineers, IT experts",
+    "category": "and railway staff."
+  },
+  {
+    "question": "Does CRIS provide training to railway staff?",
+    "answer": "Yes",
+    "category": "CRIS regularly trains railway staff for using IT systems."
+  },
+  {
+    "question": "What kind of IT infrastructure does CRIS use?",
+    "answer": "High-performance servers, secure data centers",
+    "category": "and cloud-based systems."
+  },
+  {
+    "question": "Which database systems are used in CRIS projects?",
+    "answer": "Mainly Oracle, PostgreSQL",
+    "category": "and other enterprise-level databases"
+  },
+  {
+    "question": "Does CRIS develop software in-house or outsource?",
+    "answer": "Mostly in-house by CRIS engineers",
+    "category": "with limited outsourcing."
+  },
+  {
+    "question": "How many data centers does CRIS have?",
+    "answer": "Two main data centers in New Delhi and Secunderabad.",
+    "category": null
+  },
+  {
+    "question": "Is CRIS software cloud-based?",
+    "answer": "Partially yes",
+    "category": "new projects are moving towards cloud adoption."
+  },
+  {
+    "question": "Which mobile technologies are supported by CRIS apps?",
+    "answer": "Android and iOS platforms.",
+    "category": null
+  },
+  {
+    "question": "Does CRIS use Artificial Intelligence in its projects?",
+    "answer": "Yes",
+    "category": "AI is being explored for predictive maintenance and passenger services."
+  },
+  {
+    "question": "How does CRIS ensure cybersecurity in railway IT systems?",
+    "answer": "By firewalls, data encryption, intrusion detection",
+    "category": "and audits."
+  },
+  {
+    "question": "Which payment gateways are integrated with CRIS systems?",
+    "answer": "Paytm, UPI, debit/credit cards",
+    "category": "and net banking."
+  },
+  {
+    "question": "Where is CRIS\u2019s data backup system located?",
+    "answer": "In its secondary data center (e.g.",
+    "category": "Secunderabad)."
+  },
+  {
+    "question": "Who allocates the annual budget of CRIS?",
+    "answer": "The Ministry of Railways.",
+    "category": null
+  },
+  {
+    "question": "Into which two main categories are CRIS employees divided?",
+    "answer": "IT professionals and railway domain experts.",
+    "category": null
+  },
+  {
+    "question": "What is the role of CRIS\u2019s GIS system?",
+    "answer": "Tracking assets and mapping railway infrastructure",
+    "category": null
+  },
+  {
+    "question": "When was CRIS registered as a society?",
+    "answer": "July 1986",
+    "category": null
+  },
+  {
+    "question": "What is the vision of CRIS?",
+    "answer": "To provide reliable, efficient",
+    "category": "and advanced IT solutions for Indian Railways"
+  },
+  {
+    "question": "What is the mission of CRIS?",
+    "answer": "To design, develop, implement",
+    "category": "and maintain information systems for Indian Railways"
+  },
+  {
+    "question": "Who is the current Director General (DG) of CRIS (2025)?",
+    "answer": "G.V.L. Satya Kumar",
+    "category": null
+  },
+  {
+    "question": "Name some important projects of CRIS?",
+    "answer": "FOIS, COA, PRS, UTS, NTES, e-Procurement, HRMS",
+    "category": "Parcel Management System"
+  },
+  {
+    "question": "What is NTES in Railways?",
+    "answer": "National Train Enquiry System \u2013 provides real-time train running information",
+    "category": null
+  },
+  {
+    "question": "What is HRMS by CRIS?",
+    "answer": "Human Resource Management System for railway employees",
+    "category": null
+  },
+  {
+    "question": "What is the function of COA project?",
+    "answer": "Control Office Application \u2013 for train movement monitoring and control",
+    "category": null
+  },
+  {
+    "question": "How many employees work in CRIS?",
+    "answer": "Around 700+ professionals (IT + Railway staff)",
+    "category": null
+  },
+  {
+    "question": "Where are CRIS\u2019s main offices located?",
+    "answer": "New Delhi (HQ), plus regional offices in Secunderabad, Kolkata, Mumbai",
+    "category": "Chennai"
+  },
+  {
+    "question": "Which database technologies CRIS uses mostly?",
+    "answer": "Oracle, PostgreSQL",
+    "category": "and enterprise-level databases"
+  },
+  {
+    "question": "What is the benefit of FOIS?",
+    "answer": "Freight Operations Information System \u2013 improves goods transport management",
+    "category": null
+  },
+  {
+    "question": "Which mobile app is developed by CRIS for passengers?",
+    "answer": "NTES app, UTS app",
+    "category": "IRCTC Rail Connect (backend support)"
+  },
+  {
+    "question": "CRIS is working in collaboration with which national agencies?",
+    "answer": "ISRO, NIC",
+    "category": "C-DAC"
+  },
+  {
+    "question": "What is the importance of PRS project?",
+    "answer": "Passenger Reservation System \u2013 backbone of online and counter booking in India",
+    "category": null
+  },
+  {
+    "question": "Does CRIS contribute to Digital India mission?",
+    "answer": "Yes",
+    "category": "by digitizing railway services and enabling online access"
+  },
+  {
+    "question": "What type of organization is CRIS?",
+    "answer": "An autonomous organization under the Ministry of Railways",
+    "category": null
+  },
+  {
+    "question": "Who are the main clients of CRIS?",
+    "answer": "Indian Railways and its subsidiaries.",
+    "category": null
+  },
+  {
+    "question": "What is the motto of CRIS?",
+    "answer": "\u201cIT Solutions for Indian Railways.\u201d",
+    "category": null
+  },
+  {
+    "question": "What kind of IT solutions does CRIS develop?",
+    "answer": "Ticketing, freight, passenger information, HR, finance",
+    "category": "and operations systems."
+  },
+  {
+    "question": "What is the difference between PRS and UTS?",
+    "answer": "PRS - Passenger Reservation System and UTS - Unreserved Ticketing System",
+    "category": null
+  },
+  {
+    "question": "What is the main purpose of CRIS\u2019s HRMS project?",
+    "answer": "To digitize employee records and HR management in Indian Railways.",
+    "category": null
+  },
+  {
+    "question": "How are new projects initiated in CRIS?",
+    "answer": "Based on railway requirements and approval from the Railway Board.",
+    "category": null
+  },
+  {
+    "question": "What does the R&D division of CRIS focus on?",
+    "answer": "Emerging technologies like AI, Big Data",
+    "category": "and GIS for railways."
+  },
+  {
+    "question": "Does CRIS have offices only in India or abroad as well?",
+    "answer": "Only in India (HQ in New Delhi, regional offices in cities like Secunderabad, Mumbai, Kolkata",
+    "category": "Chennai)."
+  },
+  {
+    "question": "Which programming languages are mainly used in CRIS?",
+    "answer": "Java, Python, C++",
+    "category": "and Oracle-based technologies."
+  },
+  {
+    "question": "Who is CISO of CRIS?",
+    "answer": "Aishwarya Kumar Tiwari",
+    "category": null
+  },
+  {
+    "question": "How do I create a new proposal?",
+    "answer": "\"Go to the M&P Proposal Form.\n\t\ud83d\udc49 https://devirmnp.indianrailways.gov.in/proposal/\n\tThe proposal form is divided into tabs, and you move through them one by one while \tentering the required details.\nBelow is a clear, detailed walkthrough:\n\ud83c\udf1f 1. Open the \u201cM&P Proposal Form\u201d page\nThis is the main page where all new proposals are created. You will see different tabs at the top\u2014each tab collects a specific type of information.\nYou start with the Main tab.\n\ud83c\udf1f 2. Fill in the \u201cMain\u201d tab first\nThe Main tab asks for basic but essential information such as:\n1. Proposal Category\nA choice field: Regular, Out of turn, Umbrella.\nSelect the category that best describes the type of proposal you are creating.\n2. Financial Year\nA dropdown where you choose the financial year for which this proposal applies.\nPick the correct year from the list.\n3. Replacement / Addition\nRadio buttons: choose Replacement if the item replaces an existing one, or Addition if it is a new item.\n4. Department\nA read-only or pre-filled field showing your department.\nUsually auto-filled from your user profile.\n5. Division\nA pre-filled field showing your division (e.g., DLI).\nAuto-filled based on your user account or selection.\n6. Railway\nA pre-filled field showing the railway zone (e.g., NR).\nAuto-filled from your user profile or role..\n\ud83c\udf1f 3. Click \u201cSave and Continue\u201d to move ahead\nAfter filling the Main tab, click the Save and Continue button.\nWhen you do this:\nThe system creates a draft automatically\nYour work is saved\nA draft entry for your proposal now appears in the List of Proposals section\n\ud83d\udc49 https://devirmnp.indianrailways.gov.in/list_of_proposal/\nYou can return later and continue filling without starting over\n\ud83c\udf1f 4. Fill the remaining tabs one by one\nEach tab collects a different category of information. A typical proposal form includes tabs such as:\nCof/Comp \u2013 comparable items or standard references\nCost Details \u2013 full cost structure, components, and estimates\nJustification \u2013 why the item is needed\nROR (Reason of Requirement) \u2013 detailed reasoning and operational background\nUpload Documents \u2013 attach supporting files like specifications, quotations, images, etc.\nYou can switch between the tabs freely.\n\ud83c\udf1f 5. Use the \u201cSave Draft\u201d button anytime\nApart from the automatic draft created earlier, the form also provides a Save Draft button.\nYou can use this button to:\nUpdate your draft with new information\nSave changes as you edit\nStore uploaded documents\nEnsure no data is lost while working\nSaving a draft does not submit the proposal or lock anything.\n\ud83c\udf1f 6. Return to your draft whenever you want\nWhenever you want to continue working:\nGo to List of Proposals\nFind your proposal marked as Draft\nOpen it and proceed with the remaining tabs\nYou can edit your draft as many times as required.\n\ud83c\udf1f 7. When everything is complete, move to final steps\nOnce all tabs are filled and documents are attached:\nFinalize the proposal (this checks your data and locks the completed version)\nInitiate the proposal (this sends it into the official approval process)\nFor the complete flow explained in a video manual, please refer to the Help Center.\nYou can access it here:\n\ud83d\udc49 https://devirmnp.indianrailways.gov.in/content_list/ \"\nMNP - Proposal Management\tCan I save a proposal and complete it later?\t\"Yes. The system is designed so that you can start a proposal and finish it whenever you want.\nWhen you begin filling the form, the system automatically creates a draft as soon as you complete the first tab and click \u201cSave and Continue.\u201d You do not need to do anything extra. This automatic draft stores all the details you have entered so far.\nAfter this point, the draft becomes visible in the \u201cList of Proposals\u201d section.\n\ud83d\udc49 https://devirmnp.indianrailways.gov.in/list_of_proposal/#cof\nYou can open it anytime, continue entering information, and resume the proposal from where you left off.\nIn addition to the automatic draft, there is also a \u201cSave Draft\u201d button available on the form. You can use this button whenever you want to manually update your draft with the latest information. This ensures that your ongoing changes are stored safely without submitting the proposal for finalization or approval.\nIn summary:\nThe draft is created automatically after the first tab.\nIt appears in the List of Proposals, where you can access it later.\nYou may continue editing it at any time.\nThe Save Draft button lets you keep updating and saving changes while you work.\nThis allows you to complete the proposal at your own pace without losing any information.\"\nMNP - Proposal Management\tWhat is the difference between \"Save Draft,\" \"Finalize,\" and \"Initiate?\t\"Save Draft:\nUse Save Draft when you want to store the information you have entered so far without submitting it for any checks or processing. This option simply saves your work-in-progress so you can return later and continue. At this stage, the proposal is visible only to you and does not enter any workflow.\nFinalize:\nSelect Finalize when all required details and documents have been entered correctly and the proposal is complete. The system will perform necessary validations and lock the proposal as a finalized version. Finalizing prepares the proposal for submission but does not start the approval process.\nInitiate:\nChoose Initiate when you are ready for the proposal to move into the official approval workflow. This action forwards the proposal to the designated officers for review, vetting, and approval according to the workflow rules.\nYou will see all three buttons inside the proposal form.\"",
+    "category": null
+  },
+  {
+    "question": "How do I know where my proposal is in the approval process?",
+    "answer": "\"You can track everything from the Workflow Application page. \ud83d\udc49 https://devirmnp.indianrailways.gov.in/workflow_application/\nThis page shows every file that is currently moving through the approval chain.\nHere\u2019s how to understand it step-by-step:\n\ud83c\udf1f 1. Go to the \u201cWorkflow Application\u201d page\nThis is where the system shows all files that require your attention.\nYou will see tabs like:\nPending for action (files waiting for you)\nPending for comments\nForwarded/Reverted/Vetting\nApproved / Rejected\nSanction\nSent Info\nEach tab groups files by their status so you know exactly what is happening.\n\ud83c\udf1f 2. Look at \u201cPending for action\u201d\nIn the screenshot, we are on Pending for action (15).\nThis means 15 files are waiting for your action, such as forward, approve, comment, or upload something.\n\ud83c\udf1f 3. Understand the table columns\nThe table lists each file in a row and tells you:\nActivity Name \u2013 What type of file it is (e.g., RSP Proposal)\nRailway/Type \u2013 Which railway/unit sent it\nFile ID \u2013 Unique file number\nFile Desc \u2013 Short description of the case\nStatus \u2013 Current workflow stage (e.g., Ext. Forward)\nSent By \u2013 Who forwarded the file to you\nPending With \u2013 Who is supposed to act next\nDate \u2013 When it was received\nDocument \u2013 PDF file attached\nFile Movement \u2013 Shows full tracking history\nAction \u2013 Button to take action\nInfo \u2013 Additional details\n\ud83c\udf1f 4. To check the full history (\u201cWhere is my file now?\u201d)\nClick the File Movement icon\n\ud83d\udd04 (the circular arrow pointed to in the screenshot).\nThis opens a detailed timeline showing:\nWho sent the file\nWhen it moved\nWhat action was taken\nNext person in the chain\nAll remarks\nComplete audit trail\n\ud83c\udf1f 5. If you want to download or view documents\nClick the red PDF icon under the Document column.\n\ud83c\udf1f 6. If you want to take action on the file\nClick the blue download/arrow button under Action.\nThat page will let you:\nForward\nApprove\nReturn\nUpload\nAdd comments\nComplete your part of the workflow\n\u2b50 Summary\nWorkflow Application = Your inbox/outbox of all files.\nPending for Action = Files waiting for you.\nFile Movement icon = Full tracking history of the proposal.\nDocument icon = Attached PDF.\nAction button = Where you take your decision.\"\nWorkflow & Approvals\tWhat actions can I perform on a proposal that is pending my review?\t\"When a proposal appears under Pending for Action, it means the workflow system has handed the file to you, and you must take the next step.\nThe actions you see are based on your role and the exact stage of the workflow.\n\ud83d\udd35 1. Int Forward (Internal Forward)\nUse this when you want to send the proposal to the next person inside your own department/division.\n\ud83d\udd35 2. Ext Forward (External Forward)\nUse this to send the file to a different department, division, or higher authority.\nThis is used when the workflow routing goes beyond your internal chain.\n\ud83d\udd35 3. Comments\nThis allows you to record a remark without moving the file forward or backward.\nComments are added to the workflow history and appear in the File Movement timeline.\n\ud83d\udd35 4. Approve\nYou will see Approve only if your role includes approval authority for this stage.\nClicking Approve moves the proposal to the next approval level or to the sanctioning authority.\n\ud83d\udd35 5. Reject\nReject is used when the proposal cannot be accepted in its current form.\n\ud83d\udd35 6. Revert\nRevert sends the proposal one step back in the workflow (to the officer who forwarded it to you).\nThis is used when correction or clarification is needed at the previous stage.\n\ud83d\udd35 7. Vetting\nIf your role includes vetting, the Vetting button appears.\nThis allows you to record vetting remarks and mark the file as vetted before forwarding.\n\ud83d\udd35 8. Revise\nWhen you click Revise, the proposal form re-opens and becomes editable so you can make changes, save them, and submit it again.\n\ud83d\udd359. Sanction\nThe proposal receives final approval\nThe workflow moves it into the \u201cSanctioned\u201d category\nYou will see this button only if the proposal has reached the sanction stage and your role includes sanctioning power.\n\ud83d\udcd8 Other Important Tools on the Same Page\n\ud83d\udcc4 Document (PDF icon)\nLets you view the proposal PDF submitted earlier.\n\ud83d\udd01 File Movement (curved arrow icon)\nShows complete tracking history:\nWho forwarded it\nWho approved\nWho added comments\nDates and remarks\nEvery workflow step\nThis helps you understand exactly where the file has been and why it reached you.\n\u2b50 Summary\nWhen a proposal is pending your review, you can take one of these actions depending on your role and the workflow stage:\nInt Forward \u2022 Ext Forward \u2022 Comments \u2022 Approve \u2022 Reject \u2022 Revert \u2022 Vetting \u2022 Revise\nForward \u2192 move it to the next officer\nApprove \u2192 approve the proposal\nReject \u2192 close it due to issues\nRevert \u2192 send it back one step\nVetting \u2192 record vetting remarks\nRevise \u2192 Re-edit the proposal\nComments \u2192 add notes without moving the file\nDocument & File Movement \u2192 view the PDF and full tracking details\nThis ensures you always know exactly what action you can take and what each button does.\"\nWorkflow & Approvals\tCan I get a PDF copy of a proposal or report?\t\"Yes. The system allows you to download or generate a PDF at different stages of the workflow.\n\ud83c\udf1f 1. Download the Proposal PDF (from Workflow Application) \ud83d\udc49 https://devirmnp.indianrailways.gov.in/workflow_application/\nWhen your proposal enters the workflow, a PDF icon appears in the Document column.\nJust click the red PDF button to download or view the full proposal file.\n\ud83c\udf1f 2. Get the Workflow Movement PDF (tracking report)\nTo download a PDF showing the entire approval trail, including:\nWho forwarded\nWho approved\nRemarks\nStatus changes\nDates & attachments\nOpen File Movement \u2192 click Generate PDF.\nThis creates a full workflow history PDF for audit and record-keeping.\n\u2b50 Summary\nYes \u2014 you can get PDF copies:\nProposal PDF \u2192 from the PDF icon in Workflow Application\nWorkflow Movement PDF \u2192 from the File Movement \u2192 Generate PDF page\nBoth are officially formatted and ready for submission or audit.\"",
+    "category": null
+  },
+  {
+    "question": "How can I send a message to another user within the application?",
+    "answer": "\"You can communicate with any user inside the system using the built-in Message Center.\nThis allows you to send messages, forward threads, reply, and attach documents.\n\ud83c\udf1f 1. Open the Message Center \ud83d\udc49 https://devirmnp.indianrailways.gov.in/mail_server/\nGo to Message Center from the left-side menu.\nHere you will see tabs like:\nInbox\nSent\nImportant\nStarred\nDeleted\n\ud83c\udf1f 2. Click \u201cCompose\u201d to send a new message\nWhen you choose to create a new message:\nSelect the recipient from the user list\nEnter subject\nWrite your message in the editor\nAttach files if needed (attachments are fully supported)\nThe system automatically saves:\nSender\nRecipient\nMessage body\nTimestamp\nAttachments\n\ud83c\udf1f 3. Send the message\nClick Send and the message will immediately appear in:\nYour Sent folder\nThe recipient\u2019s Inbox\nMessages also support encryption/decryption internally, ensuring safe communication.\n\ud83c\udf1f 4. Reply, Forward, Star, or Mark Important\nAfter sending/receiving a message, you can:\nReply within the same thread (threading is supported)\nForward the whole conversation\nStar the message for quick access\nMark as Important\nDelete / Restore messages\n\u2b50 Summary\nTo send a message:\nOpen Message Center\nClick Compose\nSelect user \u2192 Type message \u2192 Attach file\nClick Send\nYour message will reach the user instantly inside their inbox.\"",
+    "category": null
+  },
+  {
+    "question": "Can I organize my messages?",
+    "answer": "\"Yes. The Message Center \ud83d\udc49 https://devirmnp.indianrailways.gov.in/mail_server/ gives you several built-in tools to keep your messages neatly organized.\n\ud83c\udf1f 1. Use the message categories (automatic organization)\nMessages are arranged into different tabs, so you can easily find what you need:\nInbox \u2013 All messages received\nSent \u2013 Messages you have sent\nImportant \u2013 Messages you\u2019ve marked as important\nStarred \u2013 Messages you\u2019ve flagged for quick access\nDeleted \u2013 Messages moved to the trash but still recoverable\nThese folders are automatically maintained by the system.\n\ud83c\udf1f 2. Mark a message as Important\nYou can mark any message as Important so it appears in the Important tab.\nThis helps you track urgent or high-priority communication.\n\ud83c\udf1f 3. Star messages for quick access\nStarring a message places it in the Starred section.\nUse this to quickly return to messages you need to revisit.\n\ud83c\udf1f 4. Delete and Restore messages\nWhen you Delete a message, it moves to the Deleted folder\nYou can restore it at any time (restore applies to the entire thread)\nThis keeps your inbox clean without permanently losing anything.\n\ud83c\udf1f 5. Threaded conversations\nMessages with replies stay grouped as a single thread, making it easier to follow the conversation without losing context.\n\u2b50 Summary\nYes \u2014 you can organize your messages easily:\nInbox / Sent / Important / Starred / Deleted tabs\nMark messages as Important\nStar messages\nDelete or Restore threads\nFollow conversations through threaded view\nThe system ensures your communication stays clean, organized, and easy to manage.\"",
+    "category": null
+  },
+  {
+    "question": "Why was I logged out of the system automatically?",
+    "answer": "\"The system logs you out automatically as a security measure. This happens mainly for session timeout and idle inactivity.\n\ud83c\udf1f 1. Session Timeout (Security Policy)\nThe application uses session-based login.\nIf you stay inactive for too long, your session expires automatically.\nThis prevents:\nUnauthorized access\nAccidental misuse if you forget to log out\nOthers from using your account on a shared system\n(The session handling is managed in the backend authentication logic.)\n\ud83c\udf1f 2. Idle Inactivity\nIf the system detects no activity\u2014no clicks, no navigation, no data entry\u2014it logs you out to protect your information.\n\ud83c\udf1f 3. Multiple Logins or Browser Close\nIn some cases, if you:\nLog in from another browser\nClose the browser unexpectedly\nLose your internet connection\nYour session may also be cleared for safety.\n\ud83c\udf1f 4. System Reset or Server Refresh\nIf the admin resets sessions or the server refreshes, the system may log out all active users.\n\u2b50 Summary\nYou were automatically logged out because the system enforces session timeout and inactivity rules to protect your account.\nThis is normal and part of the application\u2019s security features.\"",
+    "category": null
+  },
+  {
+    "question": "Does the system keep a log of my login activity?",
+    "answer": "\"Yes. The system automatically records every login and logout you perform.\nThis is done through the built-in login history feature.\n\ud83c\udf1f 1. Login details are saved every time you sign in\nWhenever you log in, the system creates an entry in the login_history table containing:\nYour username\nSession key\nBrowser type\nOperating system\nIP address\nLogin date & time\nYour user level\nThis happens immediately during login using the login handler.\n\ud83c\udf1f 2. Logout is also recorded automatically\nWhen you click logout, the system updates your login record by adding the exact logout date & time.\nThis ensures a complete session trail.\n\ud83c\udf1f 3. Session management is also tracked\nThe system also stores your active session key in a session-tracking table.\nThis prevents duplicate/multiple logins and improves security.\n\u2b50 Summary\nYes \u2014 the system keeps a full log of your activity:\nEvery login\nEvery logout\nYour browser, OS, IP,  session key\nYour user level during login\nAll of this is stored securely to maintain accountability and user security.\"",
+    "category": null
+  },
+  {
+    "question": "How to create user IDs?",
+    "answer": "\"You can create new User IDs from the User Master page by filling a simple form.\nHere\u2019s a clear, step-by-step guide:\n\ud83c\udf1f 1. Open the \u201cUser Master\u201d page in the Master tab\n\ud83d\udc49 https://devirmnp.indianrailways.gov.in/createuser/\nClick the Add button to open the User Details window.\n\ud83c\udf1f 2. Fill the required fields\nYou will see the following options:\nBasic Details\nRailway* \u2192 Select the railway zone\nDivision* \u2192 Select the division under that railway\nLocation Type \u2192 RB / ZR-PU / DIV-UNIT / Other\nRole Details\nUser Level* \u2192 Select the user\u2019s level of access\nDepartment* \u2192 Choose the department\nDesignation* \u2192 Select the post/designation\nWill Submit Proposal To \u2192 Select the officer to whom this user will send proposals\nFinance Associate \u2192 Select the linked finance officer\n\ud83c\udf1f 3. User ID is created automatically\nYou do not type the User ID.\nAfter selecting the required details, the system automatically generates the User ID in the grey \u201cUser ID\u201d box.\n\ud83c\udf1f 4. (Optional) Add HRMS Details\nIf the user has an HRMS ID, tick the HRMS ID box and fill the employee information.\n\ud83c\udf1f 5. Click \u201cSave\u201d\nWhen you click Save:\nThe user is created\nThe User ID becomes active immediately\nYou will see a success message\nThe new user appears in the user list on the main page\n\u2b50 Summary\nTo create a User ID:\nUser Master \u2192 Add \u2192 Fill Railway/Division/Department/Level/Designation \u2192 System auto-generates User ID \u2192 Save\"",
+    "category": null
+  },
+  {
+    "question": "How to create a designation?",
+    "answer": "\"You can add new designations from the Add Designation tab in the Designation module.\n\ud83c\udf1f 1. Open the Add Designation page\n\ud83d\udc49 https://devirmnp.indianrailways.gov.in/designation_request/\nClick on the Add Designation tab.\n\ud83c\udf1f 2. Fill the required fields\nYou must enter:\nPost Details\nPost* \u2192 Select Post from the dropdown\nDepartment* \u2192 Automatically filled once Post is selected\nCategory \u2192 Auto-filled\nPay Level (Min/Max) \u2192 Auto-filled\nLocation Information\nRailway/Division*\nStation*\nReporting Officer*\nWork Areas (if required)\nWork Area 1 (optional)\nWork Area 2 (optional)\nContact Details\nMobile Number*\nEmail Address*\nCharge Type*\nEnter the purpose or description of this designation.\n\ud83c\udf1f 3. The \u201cDesignation\u201d field is auto-generated\nAs soon as you select:\nPost\nWork Area 1\nWork Area 2\nThe system automatically creates the Designation name and shows it in the grey \u201cDesignation\u201d box.\nYou DO NOT type it manually.\n\ud83c\udf1f 4. Choose how you want to submit\nYou will see two buttons:\n\ud83d\udd35 Self Approve\nUse this if you are allowed to directly approve the designation.\n\ud83d\udd35 Save and Forward\nUse this if your designation must be forwarded to another authority.\nIf you choose this, you must select:\nForward To Officer* (compulsory for this option)\n\ud83c\udf1f 5. Submit\nAfter clicking Self Approve or Save and Forward:\nThe designation is created\nIt moves into the relevant tab (Forwarded / Pending / Action Taken)\nIt also appears in All Designation list\n\u2b50 Summary (chatbot-friendly)\nTo create a Designation:\nAdd Designation \u2192 Fill Post, Railway/Division, Station, Contact \u2192 System auto-creates Designation \u2192 Choose \u201cSelf Approve\u201d or \u201cSave & Forward\u201d \u2192 Submit\"",
+    "category": null
+  },
+  {
+    "question": "how to create a post?",
+    "answer": "\"The Post Master is where you define posts that can later be assigned to users during user creation.\nHere\u2019s the full, clear step-by-step guide.\n\ud83c\udf1f 1. Open the \u201cCreate Post\u201d page \ud83d\udc49 https://devirmnp.indianrailways.gov.in/postmaster/\nGo to the Master section and click Post Master -> Create Post.\nThis page lets you add new posts and update existing ones.\nThe form usually includes fields like:\nPost Category\nPost Code\nPost Description\nMax/Min Level\nDepartment\n\ud83c\udf1f 2. Fill in the required details\nEnter the details of the new post:\n\ud83c\udf1f 3. Click \u201cSubmit\u201d\nWhen you submit:\nThe system creates a new record in the post/designation master table\nThe post becomes available in dropdowns during User Creation\nA success message appears on top of the screen\n\ud83c\udf1f 4. View, edit, or update existing posts\nBelow the form, you will see a list/table of all posts.\nClick Edit next to the post\nThe fields load into the form\nMake your changes\nClick save changes\nThe Post Master record gets updated.\n\ud83c\udf1f 5. Post Master immediately reflects in User Creation\nAfter creating a post, it becomes available in the Designation / Post dropdown when adding a new user.\nThis ensures your organisation\u2019s hierarchy stays consistent.\"",
+    "category": null
+  },
+  {
+    "question": "What is the purpose of the M&P Proposal Form?\t\"The M&P Proposal Form is used to create and submit proposals for Machinery & Plant (M&P) items within your railway unit.",
+    "answer": "It collects all the necessary details required for approval, budgeting\n\ud83c\udf1f 1. To request new machinery or replace existing equipment\nYou can use this form when you need to:\nPurchase a new M&P item\nReplace an old or unserviceable machine\nAdd additional equipment needed for operations\n\ud83c\udf1f 2. To provide complete technical and financial details\nThe form organizes information into multiple tabs so you can clearly present:\nBasic proposal information\nTechnical specifications\nComparable items (Cof/Comp)\nDetailed cost estimates\nJustification and ROR\nSupporting documents\nThis ensures your proposal is complete and easy for reviewers to process.\n\ud83c\udf1f 3. To create a proper audit trail and workflow\nOnce submitted, the proposal enters the official approval workflow where:\nOfficers review\nFinance examines\nApprovals and sanctions are recorded\nMovements are tracked\nThe form ensures transparency and proper documentation at every stage.\n\ud83c\udf1f 4. To standardize proposal submission across divisions\nThe Form ensures every proposal follows the same structure, making it easier for:\nDepartments\nDivisions\nZonal Headquarters\nFinance units\nto understand, compare, and evaluate proposals.\n\u2b50 Summary\nThe M&P Proposal Form is used to formally create, document, and submit a machinery or equipment requirement.\nIt ensures all technical, financial, and justification details are provided so the proposal can move smoothly through the approval process.\"",
+    "category": "and processing of an M&P requirement."
+  },
+  {
+    "question": "What other sections does the form include apart from the main tab?",
+    "answer": "\"After completing the Main tab\nEach tab collects a different category of information needed to complete your proposal.\nHere are the sections you will see:\n\ud83c\udf1f 1. Cof/Comp (Comparable Items)\nThis tab is used to search for and add standard comparable items.\nIt helps the reviewing officers understand similar models, specifications, and costs.\n\ud83c\udf1f 2. Cost Details\nHere you enter the complete cost structure, including:\nBase cost\nTaxes\nAdditional charges\nTotal estimated amount\nThis tab ensures the financial details are clear and properly documented.\n\ud83c\udf1f 3. Justification\nUse this tab to explain why the item is required.\nYou can describe:\nOperational need\nSafety requirement\nMaintenance issues\nEfficiency improvements\nA clear justification helps with faster approval.\n\ud83c\udf1f 4. ROR (Reason of Requirement)\nThis section captures a detailed reasoning and background for the proposal.\nIt supports the justification by giving more context about the requirement.\n\ud83c\udf1f 5. Upload Documents\nIn this tab, you can attach all supporting files such as:\nTechnical specifications\nQuotations\nImages\nLayouts\nLetters\nAny mandatory documents\nAttachments make your proposal complete and easy to verify.\n\u2b50 Summary\nApart from the Main tab, the proposal form includes:\nCof/Comp \u2022 Cost Details \u2022 Justification \u2022 ROR \u2022 Upload Documents\nEach section captures important information to help process your proposal smoothly and accurately.\"",
+    "category": "the M&P Proposal Form provides several additional sections."
+  },
+  {
+    "question": "How can I modify the proposal after initiation?",
+    "answer": "\"Once a proposal has been initiated\nHowever, the system still allows modifications through the Revise option.\nHere\u2019s how it works:\n\ud83c\udf1f 1. Wait until the proposal comes back to you\nThe proposal must be  reverted to you by the reviewing officer.\nThis usually happens when they need corrections or additional information.\nYou will see the proposal under:\n\ud83d\udc49 Workflow Application \u2192 Pending for Action\n\ud83c\udf1f 2. Click the \u201cRevise\u201d button\nWhen the proposal is pending with you, the Action column will show a Revise option.\nClick Revise to reopen the proposal form.\nThis unlocks all tabs so you can edit:\nMain details\nTechnical information\nCost details\nJustification\nROR\nUpload documents\n\ud83c\udf1f 3. Make the required changes\nAfter clicking Revise, the proposal becomes editable just like a draft.\nYou can:\nUpdate entries\nAdd or modify justification\nUpload new documents\nCorrect mistakes\n\ud83c\udf1f 4. Save and re-submit\nOnce your changes are complete:\nClick Initiate again to resend it into the approval workflow\nThe reviewing officer will now receive the updated version.\n\u2b50 Summary\nYou cannot edit an initiated proposal directly, but you can modify it when it is sent back to you by using the Revise button.\nThis reopens the form, lets you update all details, and allows you to resubmit the corrected version.\"",
+    "category": "it enters the official workflow and cannot be edited directly."
+  },
+  {
+    "question": "What's the difference between \"reject\", \"revert\", and \"revise\"?",
+    "answer": "\"These three actions look similar\nLet\u2019s break them down simply:\n\u274c 1. Reject\nReject means the proposal is completely declined.\nThe workflow ends\nThe proposal cannot move forward\nNo further action happens unless a fresh proposal is created\nUsed when the proposal is not acceptable at all (not fixable or not required)\nReject = Final dismissal\n\ud83d\udd04 2. Revert\nRevert sends the proposal one step back in the workflow to the previous officer.\nOfficers use Revert when:\nCorrections are required\nDocuments are missing\nClarifications are needed\nSomething must be changed before approval\nAfter Revert, the file appears in your Pending for Action list.\nRevert = Send back for correction\n\u270f\ufe0f 3. Revise\nUse Revise after the proposal is returned to you.\nThis action reopens the proposal and allows editing of:\nMain details\nCost\nJustification\nROR\nUploaded documents\nAny tab that needs correction\nAfter revising:\nInitiate again\nRevise = Edit the proposal after it returns to you\n\u2b50 Summary Table\nAction\tWho Uses It?\t                                                What It Means\t                                  What Happens?\nReject\tApproving officer\t                                                Proposal is not accepted\t                  Workflow ends completely\nRevert\tReviewing/Approving officer\t                        Proposal needs correction\t                  Sent back to previous user\nRevise\tProposal creator\t                                                Edit/modify proposal after Revert\t  Proposal becomes editable again\n\ud83d\udd11 In simple words\nReject \u2192 Stop\nRevert \u2192 Send back\nRevise \u2192 Edit\"",
+    "category": "but they do very different things inside the workflow."
+  },
+  {
+    "question": "How do I delete a message?",
+    "answer": "\"You can delete any message from your Message Center using the Delete option.\nHere\u2019s how:\n\ud83c\udf1f 1. Open the Message Center\n\ud83d\udc49 https://devirmnp.indianrailways.gov.in/mail_server/\nGo to the tab where your message is located (Inbox, Sent, Starred, Important).\n\ud83c\udf1f 2. Select the message you want to delete\nOpen the message or select it from the list.\n\ud83c\udf1f 3. Click the \u201cDelete\u201d button\nUse the Delete option shown for that message.\nOnce you delete it:\nThe message moves to the Deleted tab\nIt is not removed permanently\nYou can restore it anytime from the Deleted section\n\u2b50 Summary\nTo delete a message:\nMessage Center \u2192 Open message \u2192 Click Delete \u2192 Message moves to Deleted folder\"",
+    "category": null
+  },
+  {
+    "question": "What is shown in the Chats section?",
+    "answer": "\"The Chats section shows all your one-to-one chats and group chats inside the system.\nIt works like an internal chat window where you can quickly message colleagues.\nHere\u2019s exactly what you will see:\n\ud83c\udf1f What appears in the Chats list?\nEach chat entry shows:\n\u2022 User or Group Name\nWho the conversation is with \u2014 either a single user or a group.\n\u2022 Last Message Preview\nA short preview of the most recent text or attachment.\n\u2022 Date & Time of Last Message\nSo you can see when the latest activity happened.\n\u2022 Unread Message Count\nA small badge showing how many unread messages you still have in that chat.\n\ud83c\udf1f What kinds of chats are shown?\nThe Chats section displays:\n\u2714 One-to-One Chats\nPrivate conversations between you and another user.\n\u2714 Group Chats\nIf you are a member of any group, they appear here with the group name.\n\ud83c\udf1f How are they ordered?\nChats are automatically sorted by the most recent message, with unread conversations shown first.\n\ud83c\udf1f Summary\nThe Chats section shows:\nYour individual chats\nYour group chats\nLast message preview\nDate & time of last activity\nUnread message count\nIt\u2019s your quick-access list for all ongoing conversations inside the system.\"",
+    "category": null
+  },
+  {
+    "question": "What is the MNP-RSP project?",
+    "answer": "\"The MNP\u2013RSP Project is an online system developed by Indian Railways to manage the entire process of handling Machinery & Plant (M&P) and Rolling Stock (RSP) proposals in a fully digital manner.\nIt brings all departments, divisions, and officers onto one platform so proposals can be created, processed, approved, and monitored smoothly.\n\ud83c\udf1f What the project does\n\u2714 Digitizes proposal creation\nOfficers can create M&P and RNP proposals online using structured forms instead of paper files.\n\u2714 Automates the workflow\nEach proposal moves automatically through the correct approval path \u2013\nfrom the originating user to Finance, Mechanical, Electrical, and finally to sanctioning authorities.\n\u2714 Enables tracking & transparency\nEvery step, action, comment, and approval is recorded.\nUsers can track the status anytime through the Workflow Application page.\n\u2714 Ensures standardization\nAll proposals follow the same format, the same checks, and the same documentation requirements across the Railways.\n\u2714 Provides secure communication\nBuilt-in Message Center and Chat allow users to exchange information without external apps.\n\ud83c\udf1f Why it exists\nThe MNP\u2013RNP Project was created to:\nReduce delays in proposal movement\nRemove manual paperwork\nImprove accuracy and accountability\nMake approvals faster and transparent\nProvide proper audit trails\n\u2b50 Summary\nThe MNP\u2013RNP Project is a unified digital platform for creating, processing, and approving M&P and RNP proposals across Indian Railways, ensuring faster workflow, transparency, and better coordination between all departments.\"",
+    "category": null
+  },
+  {
+    "question": "How do I change the password?",
+    "answer": "\"You can change your password anytime from the Change Password page inside the portal.\n\ud83c\udf1f 1. Open the Change Password page\nClick your profile icon (top-right) \u2192 choose Change Password\nor go directly to:\n\ud83d\udc49 https://devirmnp.indianrailways.gov.in/changePassword/\n\ud83c\udf1f 2. Enter your current password\nIn the Old Password field, type the password you are using right now.\n\ud83c\udf1f 3. Enter your new password\nType the new password you want to set.\n\ud83c\udf1f 4. Confirm the new password\nRe-enter the same new password in Confirm Password to avoid typing mistakes.\n\ud83c\udf1f 5. Click \u201cSubmit\u201d\nWhen you click Submit:\nYour password is updated immediately\nYou will be asked to use the new password the next time you log in\nIf you want to clear what you typed, use the Reset button.\n\u2b50 Summary\nTo change your password:\nChange Password \u2192 Enter old password \u2192 Enter new password \u2192 Confirm \u2192 Submit\"",
+    "category": null
+  }
+]
