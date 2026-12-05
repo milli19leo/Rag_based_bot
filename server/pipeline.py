@@ -16,10 +16,12 @@ class RAGPipeline:
                  model: Any | None = None) -> None:
         self.index_path, self.docs_path = Path(index_path), Path(docs_path)
         self.top_k, self.distance_threshold = top_k, distance_threshold
-        self.model = model or SentenceTransformer(model_name)
+        self.model = model
         self.index = None
         self.docs: list[dict[str, Any]] = []
         self._load_vectorstore()
+        if self.model is None:
+            self.model = SentenceTransformer(model_name)
 
     def _load_vectorstore(self) -> None:
         if not self.index_path.is_file() or not self.docs_path.is_file():
