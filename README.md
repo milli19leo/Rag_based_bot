@@ -1,246 +1,247 @@
 # CRIS RAG-Based Chatbot
 
-A Retrieval-Augmented Generation (RAG) chatbot prototype built for the Centre for Railway Information Systems (CRIS). The repository implements semantic retrieval over a structured railway question-and-answer dataset using **Sentence Transformers** and **FAISS**, with a Flask API exposing the retrieval workflow to a frontend.
+A retrieval-based chatbot prototype built around a railway question-and-answer dataset. It uses Sentence Transformers to encode questions, FAISS for nearest-neighbour retrieval, and Flask to expose the retrieval pipeline to a frontend.
 
-> **Implementation note:** The current code in this repository does not contain an Ollama integration. The Flask API returns a `gemini_needed` signal when the retrieved result does not meet its confidence threshold, leaving the fallback generation step to the frontend. The README documents the code currently present in the repository rather than claiming an Ollama-based generation path.
+> **Scope:** This repository currently implements semantic retrieval and extractive answer selection. It does not contain a backend LLM call or an Ollama integration. When the nearest result is outside the configured distance threshold, the API returns `source: "gemini_needed"` so an existing frontend can invoke its own fallback.
 
-## Features
+## What it does
 
-- **Semantic retrieval:** Encodes user queries with `all-MiniLM-L6-v2` and searches the FAISS index.
-- **FAISS vector search:** Uses `IndexFlatL2` with L2 distance to retrieve the nearest question embeddings.
-- **Structured knowledge base:** Parses question-and-answer entries, including optional categories, from `data/dataset.txt`.
-- **Confidence-gated answers:** The Flask API returns a retrieved answer only when the best match is within the configured L2 distance threshold.
-- **REST API:** Provides endpoints for asking questions, inspecting raw retrieval results, and checking service/index status.
-- **CORS support:** Allows a separate frontend application to call the Flask API.
+- Embeds dataset questions with `all-MiniLM-L6-v2`.
+- Builds a FAISS `IndexFlatL2` index.
+- Retrieves the nearest question records for a user query.
+- Returns the stored answer only when the nearest L2 distance passes a configurable threshold.
+- Exposes ask, search, and status endpoints through Flask.
+- Shares one retrieval implementation between the API and command-line interface.
 
 ## Architecture
 
-### Data ingestion
+### Ingestion
 
 ```text
 data/dataset.txt
       |
       v
-Parse Q&A records
+Parse Q:/A: records (multi-line answers supported)
       |
       v
-Encode questions with all-MiniLM-L6-v2
+Sentence Transformers embeddings
       |
       v
-Build FAISS IndexFlatL2
+FAISS IndexFlatL2
       |
       +----> vectorstore/index.faiss
       |
       +----> vectorstore/chunks.json
 ```
 
-### Query flow
+### Runtime query
 
 ```text
-User question
-     |
-     v
-Flask API: POST /api/ask
-     |
-     v
-Sentence Transformer query embedding
-     |
-     v
-FAISS nearest-neighbour search (Top-K)
-     |
-     v
-L2 distance threshold check
-     |
-     +---- Match within threshold ----> Return retrieved answer
-     |
-     +---- Low-confidence / no match -> Return "gemini_needed"
-                                          for frontend fallback
+Client
+  |
+  v
+Flask API (/api/ask or /api/search)
+  |
+  v
+RAGPipeline
+  |
+  +--> SentenceTransformer query embedding
+  |
+  +--> FAISS nearest-neighbour search
+  |
+  +--> Distance threshold
+         |
+         +--> Match: return stored answer
+         |
+         +--> No match: source = "gemini_needed"
 ```
 
-The current Flask backend performs retrieval and confidence gating. It does not itself invoke an LLM to generate a new answer.
+The generator is extractive: it returns an answer stored in the retrieved record. It does not synthesize a new answer from multiple chunks.
 
-## Technology Stack
-
-| Component | Technology |
-|---|---|
-| Language | Python |
-| API backend | Flask |
-| Cross-origin requests | Flask-CORS |
-| Embedding model | Sentence Transformers — `all-MiniLM-L6-v2` |
-| Vector index | FAISS — `IndexFlatL2` |
-| Numerical operations | NumPy |
-| Knowledge store | JSON chunks + FAISS index |
-
-## Repository Structure
+## Repository layout
 
 ```text
 Rag_based_bot/
-├── app.py                  # Flask API, retrieval and confidence gating
-├── config.py               # Configuration values
-├── main.py                 # CLI entry point (see implementation note below)
+├── app.py                  # Flask application and REST endpoints
+├── config.py               # Environment-driven settings and absolute paths
+├── main.py                 # Interactive CLI
 ├── requirements.txt
 ├── data/
 │   └── dataset.txt         # Source Q&A dataset
 ├── server/
-│   ├── ingest.py           # Dataset parsing, embedding and FAISS index creation
-│   ├── retriever.py        # Standalone retrieval module
-│   ├── generator.py        # Direct-answer generator for retrieved context
-│   └── pipeline.py         # Simple RAG pipeline wrapper
-├── vectorstore/
-│   ├── index.faiss         # Persisted FAISS index
-│   └── chunks.json         # Q&A records aligned with the index
-└── embeddings/
+│   ├── __init__.py
+│   ├── ingest.py           # Dataset parser and FAISS index builder
+│   ├── pipeline.py         # Shared retrieval and answer-selection pipeline
+│   ├── retriever.py        # Compatibility adapter to shared pipeline
+│   └── generator.py        # Extractive answer helper
+├── tests/
+│   ├── test_api.py
+│   └── test_ingest.py
+└── vectorstore/
+    ├── index.faiss         # Generated FAISS index
+    └── chunks.json         # Generated records aligned with the index
 ```
 
-## Getting Started
+## Setup
 
-### Prerequisites
+Python 3.10+ is recommended.
 
-- Python 3.10 or later
-- pip
-
-### 1. Clone the repository
+### 1. Clone and create a virtual environment
 
 ```bash
 git clone https://github.com/milli19leo/Rag_based_bot.git
 cd Rag_based_bot
+python -m venv .venv
 ```
 
-### 2. Create and activate a virtual environment
+Activate it:
 
-**Windows (PowerShell / Command Prompt):**
-
+**Windows**
 ```powershell
-python -m venv .venv
 .venv\Scripts\activate
 ```
 
-**Linux / macOS:**
-
+**Linux/macOS**
 ```bash
-python -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 2. Install dependencies
 
 ```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 4. Build the FAISS vector store
+### 3. Build or rebuild the vector store
 
-Run ingestion from the repository root:
+Run from the repository root:
 
 ```bash
-python server/ingest.py
+python -m server.ingest
 ```
 
-This reads `data/dataset.txt`, embeds each question, creates a FAISS `IndexFlatL2` index, and writes:
+This reads `data/dataset.txt` and creates `vectorstore/index.faiss` and `vectorstore/chunks.json`. Re-run ingestion whenever the dataset or embedding model changes. The index and JSON records must always be regenerated together.
 
-- `vectorstore/index.faiss`
-- `vectorstore/chunks.json`
-
-Run ingestion again whenever the source dataset changes.
-
-### 5. Start the Flask API
+### 4. Start the API
 
 ```bash
 python app.py
 ```
 
-The API starts on:
+The API listens on `http://127.0.0.1:5000`.
 
-```text
-http://localhost:5000
+### 5. Run the CLI
+
+```bash
+python main.py
 ```
 
-The embedding model is loaded when the Flask application starts. Ensure the vector-store files exist before starting the API.
+Type `exit` or `quit` to stop.
 
-## API Reference
+### 6. Run tests
+
+```bash
+pytest -q
+```
+
+## API
 
 ### Ask a question
 
-**Endpoint:** `POST /api/ask`
+**POST** `/api/ask`
 
-**Request:**
-
+Request:
 ```json
 {
-  "question": "Enter your question here"
+  "question": "What is CRIS?"
 }
 ```
 
-**Successful RAG-match response:**
-
+Successful retrieval:
 ```json
 {
-  "answer": "Retrieved answer from the knowledge base",
+  "answer": "Answer stored in the dataset",
   "source": "rag",
-  "confidence": 0.85,
+  "confidence": 0.9,
+  "distance": 0.2,
   "retrieved": [
     {
-      "answer": "Retrieved answer from the knowledge base",
-      "question": "Related question from the dataset",
-      "category": "Example category",
-      "distance": 0.3
+      "question": "What is CRIS?",
+      "answer": "Answer stored in the dataset",
+      "category": "",
+      "distance": 0.2
     }
   ]
 }
 ```
 
-When no sufficiently close match is found, the API returns `source: "gemini_needed"` and `answer: null`. The frontend can use this signal to invoke its configured fallback.
+If the nearest match is outside the threshold, `answer` is `null` and `source` is `gemini_needed`. This preserves the existing frontend fallback contract; the backend itself does not call Gemini.
 
-### Retrieve matching records
+### Search retrieved records
 
-**Endpoint:** `POST /api/search`
+**POST** `/api/search`
 
-**Request:**
-
+Request:
 ```json
 {
-  "query": "Enter a search query",
+  "query": "railway information system",
   "top_k": 3
 }
 ```
 
-Returns the nearest records from the FAISS index, including their question, answer, category and L2 distance.
+`top_k` must be an integer from 1 to 10.
 
-### Check service status
+### Service status
 
-**Endpoint:** `GET /api/status`
+**GET** `/api/status`
 
-Returns the service status, number of loaded records and whether the FAISS index is available.
+Returns readiness and the number of loaded records. If the vector store is missing or inconsistent, the endpoint returns HTTP 503 with an error message.
 
 ## Configuration
 
-The Flask API currently defines these retrieval settings in `app.py`:
+Settings can be supplied through environment variables:
 
-| Setting | Current value | Purpose |
-|---|---:|---|
-| Embedding model | `all-MiniLM-L6-v2` | Encodes dataset questions and user queries |
-| `TOP_K` | `3` | Maximum number of nearest records retrieved |
-| `MIN_DISTANCE_THRESHOLD` | `1.2` | Maximum L2 distance accepted for a direct RAG answer |
+| Variable | Default | Purpose |
+|---|---|---|
+| `RAG_EMBEDDING_MODEL` | `all-MiniLM-L6-v2` | Sentence Transformer model |
+| `RAG_TOP_K` | `3` | Number of records retrieved |
+| `RAG_MIN_DISTANCE_THRESHOLD` | `1.2` | Maximum L2 distance accepted for direct answer selection |
+| `RAG_MAX_TOP_K` | `10` | API upper bound for requested result count |
+| `RAG_DATA_PATH` | `data/dataset.txt` | Input dataset path |
+| `RAG_VECTORSTORE_DIR` | `vectorstore/` | Generated index and JSON directory |
 
-For the current `IndexFlatL2` implementation, a smaller distance indicates a closer vector match. The threshold is a project-specific heuristic and should be validated against representative queries before being treated as a calibrated confidence score.
+The `confidence` response field is retained for compatibility with the existing frontend. It is a simple distance-derived heuristic, **not** a calibrated probability or an evaluation metric. The L2 threshold is also a heuristic and should be tuned against a labelled validation set.
 
-## Important Repository Notes
+## Dataset format
 
-- `app.py` is the Flask API entry point and implements the threshold-based RAG response flow.
-- `server/ingest.py` builds the vector store from the question-and-answer dataset.
-- The current `main.py` imports `app.pipeline`, but the repository contains `server/pipeline.py` rather than an `app` package. Treat this CLI entry point as outdated until the import/package structure is reconciled.
-- `config.py` contains configuration values, including an LLM model setting, but those values are not wired into the Flask retrieval flow shown in `app.py`.
-- The current API's `confidence` field is a distance-derived heuristic, not a statistically calibrated probability.
+Records use `Q:` and `A:` prefixes. Answers may span multiple lines. An optional `Category:` line can be included.
 
-## Potential Improvements
+```text
+Q: What is CRIS?
+A: The Centre for Railway Information Systems.
+It develops information systems for Indian Railways.
+Category: Organization
+```
 
-- Consolidate the duplicate retrieval paths into one maintained pipeline.
-- Move model names, paths, Top-K and threshold settings into a single configuration module.
-- Add request validation, structured error handling and retrieval tests.
-- Evaluate retrieval quality on a held-out query set and tune the distance threshold empirically.
-- Integrate and document the actual LLM fallback in the backend if server-side generation is required.
-- Add source identifiers or citations to retrieved answers.
+Commas inside answers are preserved.
 
-## Acknowledgements
+## Current limitations
 
-Developed as part of AI/ML internship work at the **Centre for Railway Information Systems (CRIS)**.
+- Retrieval is based on question embeddings; answer text is not independently indexed.
+- The answer is selected from one retrieved record; there is no LLM-based synthesis.
+- The threshold and confidence heuristic have not been calibrated through a documented retrieval evaluation.
+- There is no authentication or rate limiting in this prototype.
+- CORS is enabled broadly for development; restrict allowed origins before deployment.
+- Automated tests cover parser and API behavior, but not live embedding quality or end-to-end model performance.
+
+## Next engineering steps
+
+1. Add a labelled evaluation set and report Recall@K, MRR, and threshold precision/recall.
+2. Add a genuine generation stage with grounded context, source attribution, and prompt-injection handling if generative answers are required.
+3. Add production configuration for CORS, authentication, logging, timeouts, and deployment.
+4. Consider hybrid lexical + semantic retrieval only after measuring the current baseline.
+
+## Acknowledgement
+
+This prototype was developed as part of AI/ML internship work at the Centre for Railway Information Systems (CRIS).
