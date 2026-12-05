@@ -36,7 +36,7 @@ def create_app(pipeline=None):
             return jsonify({"error": "question must be a non-empty string."}), 400
         try:
             result = get_pipeline().ask(question.strip())
-        except FileNotFoundError as exc:
+        except (FileNotFoundError, ValueError) as exc:
             return jsonify({"error": str(exc)}), 503
         distance = result["distance"]
         # Legacy heuristic retained for frontend compatibility; not calibrated confidence.
@@ -64,7 +64,7 @@ def create_app(pipeline=None):
             return jsonify({"error": f"top_k must be an integer between 1 and {MAX_TOP_K}."}), 400
         try:
             results = get_pipeline().retrieve(query.strip(), top_k=k)
-        except FileNotFoundError as exc:
+        except (FileNotFoundError, ValueError) as exc:
             return jsonify({"error": str(exc)}), 503
         return jsonify({"results": results})
 
