@@ -69,7 +69,8 @@ class RAGPipeline:
         matched = best is not None and best["distance"] <= self.distance_threshold
         return {
             "answer": best["answer"] if matched else None,
-            "source": "rag" if matched else "fallback_needed",
+            # Keep this value for compatibility with the existing frontend.
+            "source": "rag" if matched else "gemini_needed",
             "distance": best["distance"] if best else None,
             "retrieved": results,
         }
